@@ -1,0 +1,12 @@
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\bin\Debug\p01_holamundo.exe.config
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\bin\Debug\p01_holamundo.exe
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\bin\Debug\p01_holamundo.pdb
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\bin\Debug\p01_holamundo.xml
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.vbprojAssemblyReference.cache
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.Form1.resources
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.Resources.resources
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.vbproj.GenerateResource.cache
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.vbproj.CoreCompileInputs.cache
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.exe
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.xml
+C:\Users\win512\Documents\Gerardo 24676 4B\p01_holamundo\p01_holamundo\obj\Debug\p01_holamundo.pdb
