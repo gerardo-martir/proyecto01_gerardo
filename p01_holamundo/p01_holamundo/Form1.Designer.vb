@@ -48,6 +48,7 @@ Partial Class Form1
         '
         'sorpresa
         '
+        Me.sorpresa.Cursor = System.Windows.Forms.Cursors.Hand
         Me.sorpresa.Image = Global.p01_holamundo.My.Resources.Resources.la_creatura_removebg_preview
         Me.sorpresa.Location = New System.Drawing.Point(458, 81)
         Me.sorpresa.Name = "sorpresa"
